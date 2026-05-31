@@ -1,0 +1,16 @@
+[project]
+name = "ecg-calibration"
+version = "0.1.0"
+description = "Multi-label ECG arrhythmia classifier"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.5.7",
+    "matplotlib>=3.10.9",
+    "neurokit2>=0.2.13",
+    "notebook>=7.5.6",
+    "numpy>=2.4.6",
+    "pandas>=2.3.3",
+    "seaborn>=0.13.2",
+    "wfdb>=4.3.1",
+]
